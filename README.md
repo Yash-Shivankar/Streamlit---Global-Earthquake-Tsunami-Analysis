@@ -67,8 +67,8 @@ This dashboard follows **scientifically accurate** seismic interpretations.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/USERNAME/REPOSITORY_NAME.git
-cd REPOSITORY_NAME
+git clone 'https://github.com/Yash-Shivankar/Streamlit---Global-Earthquake-Tsunami-Analysis.git'
+cd Streamlit---Global-Earthquake-Tsunami-Analysis
 ```
 
 ### 2. Create Virtual Environment (Recommended)
